@@ -124,5 +124,5 @@ Create 3D games:
     </svg>
     Note
   </div>
-  <p>Godot 4 introduced many breaking changes from Godot 3, including renamed nodes (e.g., KinematicBody → CharacterBody), GDScript syntax changes (e.g., <code>yield</code> → <code>await</code>), and new features like typed arrays. Always specify your version!</p>
+  <p>Godot 4 introduced many breaking changes from Godot 3, including renamed nodes (e.g., KinematicBody &rarr; CharacterBody), GDScript syntax changes (e.g., <code>yield</code> &rarr; <code>await</code>), and new features like typed arrays. Always specify your version!</p>
 </div>

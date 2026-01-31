@@ -251,9 +251,8 @@ function highlightActiveLink() {
  */
 function debounce(func, wait) {
   let timeout;
-  return function executedFunction() {
+  return function executedFunction(...args) {
     const context = this;
-    const args = arguments;
     const later = function() {
       clearTimeout(timeout);
       func.apply(context, args);
