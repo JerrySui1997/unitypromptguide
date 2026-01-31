@@ -1,0 +1,55 @@
+# Site settings
+title: AI Prompt Guide
+description: Comprehensive AI prompt tips and guides for Unity, Unreal Engine, and Godot
+baseurl: "/unitypromptguide"
+url: ""
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# Collections for organizing content
+collections:
+  unity:
+    output: true
+    permalink: /unity/:path/
+  unreal:
+    output: true
+    permalink: /unreal/:path/
+  godot:
+    output: true
+    permalink: /godot/:path/
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+      type: "unity"
+    values:
+      layout: "docs"
+      engine: "unity"
+  - scope:
+      path: ""
+      type: "unreal"
+    values:
+      layout: "docs"
+      engine: "unreal"
+  - scope:
+      path: ""
+      type: "godot"
+    values:
+      layout: "docs"
+      engine: "godot"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# Exclude files from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .git
+  - .github

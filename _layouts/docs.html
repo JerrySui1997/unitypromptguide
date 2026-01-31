@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  <span class="separator">/</span>
+  {% if page.engine %}
+  <a href="{{ '/' | append: page.engine | append: '/' | relative_url }}">{{ page.engine | capitalize }}</a>
+  <span class="separator">/</span>
+  {% endif %}
+  {% if page.category %}
+  <a href="{{ '/' | append: page.engine | append: '/' | append: page.category | append: '/' | relative_url }}">{{ page.category | replace: '-', ' ' | capitalize }}</a>
+  <span class="separator">/</span>
+  {% endif %}
+  <span class="current">{{ page.title }}</span>
+</nav>
+
+<header class="page-header">
+  <h1 class="page-title">{{ page.title }}{% if page.version %}<span class="version-badge">{{ page.version }}</span>{% endif %}</h1>
+  {% if page.description %}
+  <p class="page-description">{{ page.description }}</p>
+  {% endif %}
+</header>
+
+<article class="page-content">
+  {{ content }}
+</article>
+
+{% if page.related %}
+<section class="related-pages mt-3">
+  <h2>Related Topics</h2>
+  <ul>
+    {% for item in page.related %}
+    <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

@@ -1,0 +1,169 @@
+<aside class="sidebar" id="sidebar">
+  <nav class="sidebar-content" aria-label="Main navigation">
+    <!-- Getting Started Section -->
+    <div class="sidebar-section">
+      <h3 class="sidebar-heading" data-toggle="getting-started">
+        Getting Started
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </h3>
+      <ul class="nav-list" id="getting-started">
+        <li class="nav-item">
+          <a href="{{ '/' | relative_url }}" class="nav-link {% if page.url == '/' %}active{% endif %}">Introduction</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/getting-started/quick-start/' | relative_url }}" class="nav-link {% if page.url contains 'quick-start' %}active{% endif %}">Quick Start Guide</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/getting-started/best-practices/' | relative_url }}" class="nav-link {% if page.url contains 'best-practices' %}active{% endif %}">Best Practices</a>
+        </li>
+      </ul>
+    </div>
+    
+    <!-- Unity Section -->
+    <div class="sidebar-section">
+      <h3 class="sidebar-heading" data-toggle="unity-section">
+        Unity
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </h3>
+      <ul class="nav-list" id="unity-section">
+        <li class="nav-item">
+          <a href="{{ '/unity/' | relative_url }}" class="nav-link {% if page.url == '/unity/' %}active{% endif %}">Overview</a>
+        </li>
+        <li class="nav-item has-children">
+          <a href="{{ '/unity/scripting/' | relative_url }}" class="nav-link {% if page.url contains '/unity/scripting' %}active{% endif %}">Scripting</a>
+          <ul class="nav-sublist">
+            <li class="nav-item">
+              <a href="{{ '/unity/scripting/c-sharp-basics/' | relative_url }}" class="nav-link">C# Basics</a>
+            </li>
+            <li class="nav-item">
+              <a href="{{ '/unity/scripting/monobehaviour/' | relative_url }}" class="nav-link">MonoBehaviour</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item has-children">
+          <a href="{{ '/unity/ui/' | relative_url }}" class="nav-link {% if page.url contains '/unity/ui' %}active{% endif %}">UI Development</a>
+          <ul class="nav-sublist">
+            <li class="nav-item">
+              <a href="{{ '/unity/ui/canvas/' | relative_url }}" class="nav-link">Canvas System</a>
+            </li>
+            <li class="nav-item">
+              <a href="{{ '/unity/ui/ui-toolkit/' | relative_url }}" class="nav-link">UI Toolkit</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/unity/physics/' | relative_url }}" class="nav-link {% if page.url contains '/unity/physics' %}active{% endif %}">Physics</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/unity/animation/' | relative_url }}" class="nav-link {% if page.url contains '/unity/animation' %}active{% endif %}">Animation</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/unity/networking/' | relative_url }}" class="nav-link {% if page.url contains '/unity/networking' %}active{% endif %}">Networking</a>
+        </li>
+      </ul>
+    </div>
+    
+    <!-- Unreal Engine Section -->
+    <div class="sidebar-section">
+      <h3 class="sidebar-heading" data-toggle="unreal-section">
+        Unreal Engine
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </h3>
+      <ul class="nav-list" id="unreal-section">
+        <li class="nav-item">
+          <a href="{{ '/unreal/' | relative_url }}" class="nav-link {% if page.url == '/unreal/' %}active{% endif %}">Overview</a>
+        </li>
+        <li class="nav-item has-children">
+          <a href="{{ '/unreal/blueprints/' | relative_url }}" class="nav-link {% if page.url contains '/unreal/blueprints' %}active{% endif %}">Blueprints</a>
+          <ul class="nav-sublist">
+            <li class="nav-item">
+              <a href="{{ '/unreal/blueprints/basics/' | relative_url }}" class="nav-link">Blueprint Basics</a>
+            </li>
+            <li class="nav-item">
+              <a href="{{ '/unreal/blueprints/events/' | relative_url }}" class="nav-link">Events & Functions</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item has-children">
+          <a href="{{ '/unreal/cpp/' | relative_url }}" class="nav-link {% if page.url contains '/unreal/cpp' %}active{% endif %}">C++ Programming</a>
+          <ul class="nav-sublist">
+            <li class="nav-item">
+              <a href="{{ '/unreal/cpp/actors/' | relative_url }}" class="nav-link">Actors & Components</a>
+            </li>
+            <li class="nav-item">
+              <a href="{{ '/unreal/cpp/gameplay/' | relative_url }}" class="nav-link">Gameplay Framework</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/unreal/materials/' | relative_url }}" class="nav-link {% if page.url contains '/unreal/materials' %}active{% endif %}">Materials</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/unreal/niagara/' | relative_url }}" class="nav-link {% if page.url contains '/unreal/niagara' %}active{% endif %}">Niagara VFX</a>
+        </li>
+      </ul>
+    </div>
+    
+    <!-- Godot Section -->
+    <div class="sidebar-section">
+      <h3 class="sidebar-heading" data-toggle="godot-section">
+        Godot
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </h3>
+      <ul class="nav-list" id="godot-section">
+        <li class="nav-item">
+          <a href="{{ '/godot/' | relative_url }}" class="nav-link {% if page.url == '/godot/' %}active{% endif %}">Overview</a>
+        </li>
+        <li class="nav-item has-children">
+          <a href="{{ '/godot/gdscript/' | relative_url }}" class="nav-link {% if page.url contains '/godot/gdscript' %}active{% endif %}">GDScript</a>
+          <ul class="nav-sublist">
+            <li class="nav-item">
+              <a href="{{ '/godot/gdscript/basics/' | relative_url }}" class="nav-link">GDScript Basics</a>
+            </li>
+            <li class="nav-item">
+              <a href="{{ '/godot/gdscript/signals/' | relative_url }}" class="nav-link">Signals & Groups</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/godot/nodes/' | relative_url }}" class="nav-link {% if page.url contains '/godot/nodes' %}active{% endif %}">Nodes & Scenes</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/godot/2d/' | relative_url }}" class="nav-link {% if page.url contains '/godot/2d' %}active{% endif %}">2D Development</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/godot/3d/' | relative_url }}" class="nav-link {% if page.url contains '/godot/3d' %}active{% endif %}">3D Development</a>
+        </li>
+      </ul>
+    </div>
+    
+    <!-- Resources Section -->
+    <div class="sidebar-section">
+      <h3 class="sidebar-heading" data-toggle="resources-section">
+        Resources
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </h3>
+      <ul class="nav-list" id="resources-section">
+        <li class="nav-item">
+          <a href="{{ '/resources/prompt-templates/' | relative_url }}" class="nav-link">Prompt Templates</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/resources/troubleshooting/' | relative_url }}" class="nav-link">Troubleshooting</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ '/resources/community/' | relative_url }}" class="nav-link">Community</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</aside>
