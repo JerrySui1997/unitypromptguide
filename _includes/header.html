@@ -1,0 +1,36 @@
+<header class="site-header">
+  <div class="header-content">
+    <div class="site-logo">
+      <button class="menu-toggle" aria-label="Toggle navigation menu">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="color: #00a6ff;">
+        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+      </svg>
+      <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
+    </div>
+    
+    <nav class="header-nav">
+      <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
+      <a href="{{ '/unity/' | relative_url }}" {% if page.engine == 'unity' %}class="active"{% endif %}>Unity</a>
+      <a href="{{ '/unreal/' | relative_url }}" {% if page.engine == 'unreal' %}class="active"{% endif %}>Unreal Engine</a>
+      <a href="{{ '/godot/' | relative_url }}" {% if page.engine == 'godot' %}class="active"{% endif %}>Godot</a>
+    </nav>
+    
+    <div class="header-actions">
+      <div class="search-box">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <input type="search" placeholder="Search prompts..." aria-label="Search">
+      </div>
+      <button class="theme-toggle" aria-label="Toggle dark mode">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20" height="20">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>

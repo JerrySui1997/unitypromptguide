@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <title>{% if page.title %}{{ page.title }} - {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
+</head>
+<body>
+  <div class="page-wrapper">
+    {% include header.html %}
+    
+    <div class="main-container">
+      {% include sidebar.html %}
+      
+      <div class="content-wrapper">
+        <main class="content-main">
+          {{ content }}
+        </main>
+      </div>
+      
+      {% if page.toc %}
+      {% include toc.html %}
+      {% endif %}
+    </div>
+    
+    {% include footer.html %}
+  </div>
+  
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>
